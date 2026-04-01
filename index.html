@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>iPhone 17 Series | 17 · 17 Pro · 17e | Forged for the Future</title>
+  <!-- Bootstrap 5 CSS + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <!-- Google Fonts: Inter + Space Grotesk -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- AOS Scroll Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #020408;
+      color: #ffffff;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* animated gradient background */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at 20% 30%, rgba(99, 102, 241, 0.2) 0%, rgba(2, 4, 12, 0.98) 80%),
+                  radial-gradient(circle at 85% 70%, rgba(139, 92, 246, 0.15) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: -2;
+    }
+
+    /* floating orbs */
+    .orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(100px);
+      opacity: 0.3;
+      pointer-events: none;
+      z-index: -1;
+      animation: floatOrb 24s infinite alternate ease-in-out;
+    }
+    .orb-1 { width: 600px; height: 600px; background: #4f46e5; top: -200px; left: -150px; }
+    .orb-2 { width: 700px; height: 700px; background: #a855f7; bottom: -250px; right: -180px; animation-duration: 30s; }
+    .orb-3 { width: 500px; height: 500px; background: #06b6d4; top: 40%; left: 20%; opacity: 0.2; animation-duration: 20s; }
+
+    @keyframes floatOrb {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(60px, 50px) scale(1.15); }
+    }
+
+    /* premium glassmorphism */
+    .glass-premium {
+      background: rgba(12, 18, 30, 0.55);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 2rem;
+      transition: all 0.45s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+    }
+    .glass-premium:hover {
+      border-color: rgba(99, 102, 241, 0.55);
+      box-shadow: 0 30px 50px -18px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(99, 102, 241, 0.3);
+    }
+
+    .device-card {
+      transition: all 0.4s ease;
+    }
+    .device-card:hover {
+      transform: translateY(-12px);
+    }
+
+    /* gradient texts */
+    .gradient-pro {
+      background: linear-gradient(135deg, #F5AF19, #F12711, #A855F7);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .gradient-std {
+      background: linear-gradient(135deg, #E2E3E8, #818CF8, #60A5FA);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .gradient-e {
+      background: linear-gradient(135deg, #C0B9A8, #3B82F6, #22D3EE);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .badge-premium {
+      background: rgba(99, 102, 241, 0.2);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(99, 102, 241, 0.45);
+      border-radius: 100px;
+      padding: 0.4rem 1.2rem;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+    .badge-pro {
+      background: rgba(245, 175, 25, 0.18);
+      border-color: rgba(245, 175, 25, 0.5);
+    }
+    .badge-e {
+      background: rgba(34, 211, 238, 0.15);
+      border-color: rgba(34, 211, 238, 0.45);
+    }
+
+    .btn-glow {
+      background: linear-gradient(95deg, #4f46e5, #7c3aed);
+      border: none;
+      border-radius: 2rem;
+      padding: 0.7rem 1.6rem;
+      font-weight: 600;
+      transition: all 0.3s;
+      box-shadow: 0 4px 15px rgba(79, 70, 229, 0.4);
+    }
+    .btn-glow:hover {
+      transform: scale(1.02);
+      box-shadow: 0 8px 25px rgba(124, 58, 237, 0.6);
+      background: linear-gradient(95deg, #6366f1, #a855f7);
+    }
+
+    .spec-item {
+      background: rgba(255, 255, 255, 0.03);
+      border-radius: 1rem;
+      padding: 0.7rem 0.9rem;
+      transition: all 0.2s;
+      border-left: 3px solid #6366f1;
+      margin-bottom: 0.7rem;
+    }
+
+    .device-img {
+      max-height: 260px;
+      object-fit: contain;
+      filter: drop-shadow(0 22px 24px -12px rgba(0,0,0,0.5));
+      transition: all 0.4s;
+      width: 100%;
+    }
+    .device-card:hover .device-img {
+      transform: scale(1.02);
+      filter: drop-shadow(0 28px 30px -12px rgba(99, 102, 241, 0.4));
+    }
+
+    hr.glow-hr {
+      background: linear-gradient(90deg, transparent, #6366f1, #a855f7, transparent);
+      height: 1px;
+      border: none;
+      opacity: 0.6;
+    }
+
+    .feature-icon-glow {
+      background: linear-gradient(135deg, #818cf8, #c084fc);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-size: 1.2rem;
+    }
+
+    .img-wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: transparent;
+    }
+
+    @media (max-width: 768px) {
+      .display-2 { font-size: 2.5rem !important; }
+      .device-img { max-height: 200px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+<div class="orb orb-3"></div>
+
+<div class="container py-4 py-xl-5">
+  
+  <!-- Hero Section -->
+  <div class="row justify-content-center text-center mb-5 pb-3" data-aos="fade-up" data-aos-duration="1000">
+    <div class="col-lg-9">
+      <span class="badge-premium d-inline-block mb-4">
+        <i class="bi bi-apple me-1"></i> 2026 Series · THREE ICONS
+      </span>
+      <h1 class="display-1 fw-bold mb-3" style="letter-spacing: -0.02em;">
+        iPhone <span class="gradient-std">17</span> · <span class="gradient-pro">17 Pro</span> · <span class="gradient-e">17e</span>
+      </h1>
+      <p class="lead fs-4 text-white-75 mx-auto" style="max-width: 720px; color: #cbd5e6;">
+        <strong class="text-indigo-300">A19 Pro | A19 | A18e</strong> — Titanium. Intelligence. Essential power. <br>Every model, uniquely mastered.
+      </p>
+      <div class="mt-4 d-flex flex-wrap gap-3 justify-content-center">
+        <div class="badge-premium"><i class="bi bi-cpu me-1"></i> 3nm+ Architecture</div>
+        <div class="badge-premium"><i class="bi bi-camera me-1"></i> 48MP Fusion System</div>
+        <div class="badge-premium"><i class="bi bi-battery-charging me-1"></i> Up to 33H video (Pro)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Devices Grid: iPhone 17, iPhone 17 Pro, iPhone 17e with LOCAL PNG images -->
+  <div class="row g-5 justify-content-center mt-2">
+    
+    <!-- iPhone 17 Card -->
+    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+      <div class="glass-premium device-card p-4 h-100 d-flex flex-column">
+        <div class="text-center mb-2">
+          <span class="badge bg-dark bg-opacity-50 px-3 py-2 rounded-pill fs-7 fw-semibold">
+            <i class="bi bi-star-fill text-warning me-1"></i> A19 · Ultimate Balance
+          </span>
+        </div>
+        <div class="text-center my-3 img-wrapper">
+          <img src="assets/images/iphone17.png" 
+               alt="iPhone 17" 
+               class="device-img img-fluid"
+               onerror="this.onerror=null; this.src='https://placehold.co/600x500/1a1e2f/818cf8?text=iPhone+17'">
+        </div>
+        <h3 class="fw-bold fs-1 mt-1">iPhone <span class="gradient-std">17</span></h3>
+        <div class="d-flex align-items-center gap-2 mb-3">
+          <i class="bi bi-display fs-5 text-indigo-300"></i>
+          <span class="text-white-60 fw-semibold">6.3" Super Retina XDR · 2000 nits peak</span>
+        </div>
+        <p class="text-white-70" style="color:#b9c3e0;">A19 Bionic, 48MP Main & Ultra Wide. Next-gen Ceramic Shield, Action Button, USB-C, and vibrant new finishes: Teal, Pink, Starlight.</p>
+        
+        <div class="spec-item">
+          <i class="bi bi-camera-reels-fill me-2 feature-icon-glow"></i> <strong>48MP Main + 12MP Ultra Wide</strong> · 4K Dolby Vision
+        </div>
+        <div class="spec-item">
+          <i class="bi bi-battery-half me-2 feature-icon-glow"></i> <strong>26h video</strong> · MagSafe 25W · 20W fast charge
+        </div>
+        <div class="spec-item mb-3">
+          <i class="bi bi-shield-check me-2 feature-icon-glow"></i> Ceramic Shield 2.0 · IP68 (6m depth)
+        </div>
+        
+        <div class="mt-auto pt-3 d-flex justify-content-between align-items-center">
+          <div><span class="fs-3 fw-bold">$799</span><small class="text-white-50">*</small></div>
+          <button class="btn btn-glow rounded-pill"><i class="bi bi-bag-check me-1"></i> Pre-order</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- iPhone 17 Pro Card -->
+    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+      <div class="glass-premium device-card p-4 h-100 d-flex flex-column" style="border-top: 2px solid #f5af19;">
+        <div class="text-center mb-2">
+          <span class="badge-premium badge-pro px-3 py-2 rounded-pill fs-7">
+            <i class="bi bi-diamond-fill me-1 text-amber-400"></i> Pro · Titanium Powerhouse
+          </span>
+        </div>
+        <div class="text-center my-3 img-wrapper">
+          <img src="assets/images/iphone17pro.png" 
+               alt="iPhone 17 Pro" 
+               class="device-img img-fluid"
+               onerror="this.onerror=null; this.src='https://placehold.co/600x500/2a1f3a/f5af19?text=iPhone+17+Pro'">
+        </div>
+        <h3 class="fw-bold fs-1 mt-1">iPhone <span class="gradient-pro">17 Pro</span></h3>
+        <div class="d-flex align-items-center gap-2 mb-3">
+          <i class="bi bi-cpu fs-5 text-amber-300"></i>
+          <span class="text-white-60 fw-semibold">6.9" ProMotion 120Hz · Always-On · A19 Pro</span>
+        </div>
+        <p class="text-white-70">Grade-5 titanium chassis, triple 48MP system with tetraprism 10x optical zoom. Hardware ray tracing, ProRes video up to 4K120 fps, Wi-Fi 7.</p>
+        
+        <div class="spec-item">
+          <i class="bi bi-camera me-2 feature-icon-glow"></i> <strong>48MP Main + 48MP UW + 48MP Telephoto</strong> · 10x optical zoom range
+        </div>
+        <div class="spec-item">
+          <i class="bi bi-lightning-charge me-2 feature-icon-glow"></i> <strong>33h video</strong> · 30W fast charge · MagSafe 25W
+        </div>
+        <div class="spec-item mb-3">
+          <i class="bi bi-mic me-2 feature-icon-glow"></i> Studio-quality mics · Spatial Audio recording
+        </div>
+        
+        <div class="mt-auto pt-3 d-flex justify-content-between align-items-center">
+          <div><span class="fs-3 fw-bold">$1,099</span><small class="text-white-50">*</small></div>
+          <button class="btn btn-glow rounded-pill"><i class="bi bi-bag-check me-1"></i> Pre-order</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- iPhone 17e Card -->
+    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+      <div class="glass-premium device-card p-4 h-100 d-flex flex-column">
+        <div class="text-center mb-2">
+          <span class="badge-premium badge-e px-3 py-2 rounded-pill fs-7">
+            <i class="bi bi-bolt-fill me-1 text-cyan-300"></i> 17e · Essential Intelligence
+          </span>
+        </div>
+        <div class="text-center my-3 img-wrapper">
+          <img src="assets/images/iphone17e.png" 
+               alt="iPhone 17e" 
+               class="device-img img-fluid"
+               onerror="this.onerror=null; this.src='https://placehold.co/600x500/11212e/22d3ee?text=iPhone+17e'">
+        </div>
+        <h3 class="fw-bold fs-1 mt-1">iPhone <span class="gradient-e">17e</span></h3>
+        <div class="d-flex align-items-center gap-2 mb-3">
+          <i class="bi bi-chip fs-5 text-cyan-300"></i>
+          <span class="text-white-60 fw-semibold">6.1" Super Retina XDR · A18e · Incredible value</span>
+        </div>
+        <p class="text-white-70">Powerful A18e chip, advanced 48MP Fusion camera with 2x optical-quality zoom. All-day battery, USB-C, and durable aerospace-grade aluminum.</p>
+        
+        <div class="spec-item">
+          <i class="bi bi-camera-fill me-2 feature-icon-glow"></i> <strong>48MP Fusion</strong> · Sensor-shift OIS · 2x optical zoom
+        </div>
+        <div class="spec-item">
+          <i class="bi bi-battery me-2 feature-icon-glow"></i> <strong>22h video</strong> · Fast charge 50% in 30 mins
+        </div>
+        <div class="spec-item mb-3">
+          <i class="bi bi-lock-fill me-2 feature-icon-glow"></i> Emergency SOS via satellite · Crash Detection
+        </div>
+        
+        <div class="mt-auto pt-3 d-flex justify-content-between align-items-center">
+          <div><span class="fs-3 fw-bold">$599</span><small class="text-white-50">*</small></div>
+          <button class="btn btn-glow rounded-pill"><i class="bi bi-bag-check me-1"></i> Reserve</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Enhanced Comparison / Unified Specs Row -->
+  <div class="row mt-6 pt-5" data-aos="fade-up" data-aos-delay="400">
+    <div class="col-12">
+      <div class="glass-premium p-4 p-lg-5">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold display-6"><span class="gradient-pro">Pro-level</span> ecosystem · <span class="gradient-e">Essential</span> performance</h2>
+          <hr class="glow-hr w-50 mx-auto mt-3">
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="text-center p-3">
+              <i class="bi bi-cpu fs-1 text-indigo-400"></i>
+              <h4 class="fw-bold mt-2">Chip Dynasty</h4>
+              <p class="small text-white-60">iPhone 17 Pro: A19 Pro (10-core GPU). iPhone 17: A19 Bionic. iPhone 17e: A18e with 6-core GPU — all 3nm+ efficiency.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="text-center p-3">
+              <i class="bi bi-brightness-alt-high fs-1 text-cyan-300"></i>
+              <h4 class="fw-bold mt-2">Display Brilliance</h4>
+              <p class="small text-white-60">ProMotion 120Hz & Always-On (Pro only). HDR peak 2000 nits across 17 and Pro, 1600 nits on 17e.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="text-center p-3">
+              <i class="bi bi-cloud-upload fs-1 text-purple-300"></i>
+              <h4 class="fw-bold mt-2">Apple Intelligence</h4>
+              <p class="small text-white-60">Generative AI, Visual Intelligence, enhanced Siri, and Writing Tools. On-device privacy-first AI across all models.</p>
+            </div>
+          </div>
+        </div>
+        <hr class="glow-hr my-4">
+        <div class="row text-center">
+          <div class="col-sm-4 mb-2"><i class="bi bi-shield-lock-fill me-1"></i> Satellite SOS + Roadside Assistance</div>
+          <div class="col-sm-4 mb-2"><i class="bi bi-usb-c-fill me-1"></i> USB-C (Pro: 3.2 Gen2 up to 20Gb/s)</div>
+          <div class="col-sm-4 mb-2"><i class="bi bi-bluetooth me-1"></i> Bluetooth 5.4 & Wi-Fi 6E (Wi-Fi 7 on Pro)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Camera Deep Dive Section with LOCAL cam.jpg image -->
+  <div class="row mt-5 align-items-center g-5" data-aos="fade-up">
+    <div class="col-lg-6 order-lg-2">
+      <div class="glass-premium p-3 text-center">
+        <img src="assets/images/cam.jpg" 
+             alt="iPhone 17 Pro Camera System" 
+             class="img-fluid rounded-4" 
+             style="max-height: 360px; width: 100%; object-fit: cover;"
+             onerror="this.onerror=null; this.src='https://placehold.co/800x500/1e1a2e/8b5cf6?text=Pro+Camera+System'">
+      </div>
+    </div>
+    <div class="col-lg-6 order-lg-1">
+      <span class="badge-premium mb-3 d-inline-block"><i class="bi bi-camera-reels"></i> Next-Gen Photonic Engine</span>
+      <h2 class="fw-bold display-5">Camera systems <span class="gradient-std">reimagined</span> for every user</h2>
+      <p class="fs-5 text-white-70 mt-3">iPhone 17 Pro features a triple 48MP array with tetraprism 10x optical zoom. iPhone 17 delivers dual 48MP for stunning low-light. iPhone 17e offers a powerful 48MP Fusion camera with 2x optical-quality zoom. Capture spatial photos, cinematic mode, and 4K Dolby Vision on all models.</p>
+      <div class="row mt-4">
+        <div class="col-6">
+          <div class="d-flex align-items-center gap-2"><i class="bi bi-4-square text-indigo-400 fs-3"></i><span>4K 120fps (Pro)</span></div>
+        </div>
+        <div class="col-6">
+          <div class="d-flex align-items-center gap-2"><i class="bi bi-sliders2 text-indigo-400 fs-3"></i><span>ProRes & Log encoding</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Additional Durability & Battery Row -->
+  <div class="row mt-5 g-4" data-aos="fade-up" data-aos-delay="200">
+    <div class="col-md-6">
+      <div class="glass-premium p-4 h-100 d-flex align-items-center gap-3 flex-wrap flex-md-nowrap">
+        <i class="bi bi-battery-full fs-1 text-green-400"></i>
+        <div><h4 class="fw-bold">All-day endurance</h4><p class="mb-0 text-white-60">iPhone 17 Pro: up to 33h video. iPhone 17: 26h. iPhone 17e: 22h. Fast charge capable with 20W–30W adapter.</p></div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="glass-premium p-4 h-100 d-flex align-items-center gap-3 flex-wrap flex-md-nowrap">
+        <i class="bi bi-droplet fs-1 text-cyan-400"></i>
+        <div><h4 class="fw-bold">Built to last</h4><p class="mb-0 text-white-60">Ceramic Shield 2.0 on 17 & Pro, IP68 water resistance. 17e features aerospace-grade aluminum and IP68 durability.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Preorder CTA -->
+  <div class="row mt-5" data-aos="fade-up">
+    <div class="col-md-10 mx-auto text-center">
+      <div class="glass-premium p-5">
+        <i class="bi bi-gem fs-1 text-indigo-400"></i>
+        <h3 class="fw-bold mt-2">Available today</h3>
+        <p class="lead fs-6 text-white-60">Get up to $650 trade-in credit. 0% APR financing available.</p>
+        <button class="btn btn-glow rounded-pill btn-lg mt-2"><i class="bi bi-envelope-paper me-2"></i> Get early access</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="mt-5 pt-4 border-top border-white-10">
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center text-md-start">
+        <p class="small text-white-50 mb-0"><i class="bi bi-apple"></i> iPhone 17, iPhone 17 Pro, iPhone 17e. <br class="d-md-none"></p>
+      </div>
+      <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+        <a href="#" class="text-white-50 me-3 text-decoration-none"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" class="text-white-50 me-3 text-decoration-none"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-white-50 text-decoration-none"><i class="bi bi-youtube"></i></a>
+        <span class="ms-3 small text-white-50">© 2026 Kevin Lacaba</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ once: true, offset: 20, duration: 800, easing: 'ease-out-cubic' });
+  const btns = document.querySelectorAll('.btn-glow');
+  btns.forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      alert('✨ iPhone 17 Series: Be among the first to experience the future.');
+    });
+  });
+</script>
+</body>
+</html>
